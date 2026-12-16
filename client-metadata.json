@@ -2,6 +2,8 @@
   "client_id": "https://raw.githubusercontent.com/nitishkalyankar4-collab/antigem-mcp/main/client-metadata.json",
   "client_name": "AntiGem Binance MCP",
   "redirect_uris": [
+    "http://localhost:31472/oauth/callback",
+    "http://127.0.0.1:31472/oauth/callback",
     "http://localhost:42002/oauth/callback",
     "http://127.0.0.1:42002/oauth/callback"
   ],
